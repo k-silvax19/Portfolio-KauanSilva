@@ -20,6 +20,22 @@ export class Habilidades {
 
   public readonly habilidades: Habilidade[] = [
     {
+      titulo: 'Somnia (TCC)',
+      descricao:
+        'Somnia é uma aplicação social para registrar e compartilhar avaliações musicais. Cada pessoa pode explorar o catálogo, avaliar álbuns ou faixas e acompanhar o que a comunidade está ouvindo e comentando.',
+      urlImagem: '',
+      urlRepositorio: 'https://github.com/k-silvax19/Somnia',
+      tecnologias: ['C#', 'APIs', 'EF Core', 'Postgress', 'Angular', 'Azure'],
+    },
+    {
+      titulo: 'NoteKeeper',
+      descricao:
+        'O NoteKeeper é uma aplicação full stack para organizar notas pessoais. Cada conta tem seu próprio espaço para registrar ideias, associar categorias e alternar entre notas ativas e arquivadas.',
+      urlImagem: '',
+      urlRepositorio: 'https://github.com/k-silvax19/NoteKeeper',
+      tecnologias: ['C#', 'APIs', 'EF Core', 'SQL Server', 'Angular', 'Azure'],
+    },
+    {
       titulo: 'Gerador De Certificados Online (API)',
       descricao: 'Permite gerar um zip de certificados com pdf estilizados para cada aluno',
       urlImagem: '',

@@ -109,5 +109,20 @@ export class Tecnologias {
       descricao:
         'Desenvolvimento de aplicações .NET com ferramentas avançadas de depuração e testes',
     },
+    {
+      imagem: 'https://unpkg.com/@lobehub/icons-static-svg@1.106.0/icons/claude-color.svg',
+      titulo: 'Claude',
+      descricao: 'Uso de IA para acelerar o desenvolvimento, revisar código e resolver problemas',
+    },
+    {
+      imagem: 'https://cdn.simpleicons.org/opencode/white',
+      titulo: 'OpenCode',
+      descricao: 'Agente de código no terminal para automatizar tarefas de desenvolvimento',
+    },
+    {
+      imagem: 'https://unpkg.com/@lobehub/icons-static-svg@1.106.0/icons/codex-color.svg',
+      titulo: 'Codex',
+      descricao: 'Assistente de IA da OpenAI para escrever, explicar e refatorar código',
+    },
   ];
 }
